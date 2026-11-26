@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CreatorForge Original Spark</title>
+<style>
+@font-face{font-family:CreatorInter;src:url('assets/Inter.ttf');font-weight:400}
+*{box-sizing:border-box}html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:#151020}
+#root{position:relative;width:720px;height:1280px;font-family:CreatorInter,sans-serif;color:#faf4ff;background:radial-gradient(circle at 50% 38%,#3a2359,#151020 65%)}
+.clip{position:absolute;inset:0}.label{position:absolute;top:190px;width:100%;text-align:center;font-size:18px;letter-spacing:7px;color:#c9a5ff}
+.spark{position:absolute;left:270px;top:350px;width:180px;height:180px;border-radius:44px;background:#b792ff;transform:rotate(12deg);box-shadow:0 0 80px #9c6df740}
+.spark:after{content:'✦';display:block;text-align:center;line-height:180px;font-size:110px;color:#2a1544}
+h1{position:absolute;top:600px;margin:0;text-align:center;width:100%;font-size:64px;line-height:1.15;letter-spacing:-2px}.sub{position:absolute;top:830px;width:100%;text-align:center;font-size:22px;color:#b6a3c8}
+.line{position:absolute;left:90px;bottom:200px;width:540px;height:4px;background:#a57aff;transform-origin:left center}
+</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="720" data-height="1280" data-fps="24">
+<div id="brand" class="clip" data-start="0" data-duration="3" data-track-index="0"><div class="label">CREATORFORGE AI</div></div>
+<div id="shape" class="clip" data-start="0" data-duration="3" data-track-index="1"><div class="spark"></div></div>
+<div id="headline" class="clip" data-start="0" data-duration="3" data-track-index="2"><h1>A spark.<br/>An original story.</h1></div>
+<div id="subtitle" class="clip" data-start="0" data-duration="3" data-track-index="3"><div class="sub">Made locally. Imagined by you.</div><div class="line"></div></div>
+</div><script src="assets/gsap.min.js"></script><script>
+window.__timelines=window.__timelines||{};
+const timeline=gsap.timeline({paused:true});
+timeline.fromTo('.label',{opacity:0,y:15},{opacity:1,y:0,duration:.5},0);
+timeline.fromTo('.spark',{scale:.3,rotation:-35,opacity:0},{scale:1,rotation:12,opacity:1,duration:1,ease:'power3.out'},.15);
+timeline.fromTo('h1',{opacity:0,y:40},{opacity:1,y:0,duration:.7,ease:'power2.out'},.55);
+timeline.fromTo('.sub',{opacity:0},{opacity:1,duration:.6},1.2);
+timeline.fromTo('.line',{scaleX:0},{scaleX:1,duration:2.7,ease:'none'},.1);
+timeline.to('.spark',{rotation:24,duration:1.6,ease:'sine.inOut'},1.3);
+window.__timelines.main=timeline;
+</script></body></html>

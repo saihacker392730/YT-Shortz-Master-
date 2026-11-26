@@ -1,0 +1,14 @@
+{
+  "version": "0.9.94",
+  "passed": true,
+  "production_adapter": "trusted_cards_verified",
+  "browser_downloaded": false,
+  "model_downloaded": false,
+  "telemetry": "disabled",
+  "command": "hyperframes render --output outputs/hyperframes-smoke.mp4 --fps 24 --quality draft --workers 1 --no-browser-gpu",
+  "width": 720,
+  "height": 1280,
+  "duration": 3.0,
+  "output_bytes": 137975,
+  "elapsed_seconds": 59.88
+}

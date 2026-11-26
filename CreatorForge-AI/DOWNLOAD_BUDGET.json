@@ -1,0 +1,1499 @@
+{
+  "total_limit_bytes": 1000000000,
+  "phase": 1,
+  "cumulative_phase_limits_bytes": {
+    "1": 600000000,
+    "2": 900000000,
+    "3": 1000000000
+  },
+  "transferred_bytes": 53641244,
+  "reserved_bytes": 0,
+  "entries": [
+    {
+      "url": "https://registry.npmjs.org/npm/10.9.2",
+      "purpose": "npm bootstrap metadata",
+      "estimated_bytes": 62982,
+      "actual_bytes": 62982,
+      "state": "complete",
+      "timestamp": 1795619498.1185863
+    },
+    {
+      "url": "https://registry.npmjs.org/npm/-/npm-10.9.2.tgz",
+      "purpose": "npm bootstrap",
+      "estimated_bytes": 2714270,
+      "actual_bytes": 2714270,
+      "state": "complete",
+      "timestamp": 1795619517.1499245
+    },
+    {
+      "url": "https://pypi.org/pypi/fastapi/0.115.6/json",
+      "purpose": "Python metadata",
+      "estimated_bytes": 29984,
+      "actual_bytes": 29984,
+      "state": "complete",
+      "timestamp": 1795619839.3780203
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/52/b3/7e4df40e585df024fac2f80d1a2d579c854ac37109675db2b0cc22c0bb9e/fastapi-0.115.6-py3-none-any.whl",
+      "purpose": "fastapi 0.115.6",
+      "estimated_bytes": 94843,
+      "actual_bytes": 94843,
+      "state": "complete",
+      "timestamp": 1795619839.7727308
+    },
+    {
+      "url": "https://pypi.org/pypi/starlette/0.41.3/json",
+      "purpose": "Python metadata",
+      "estimated_bytes": 38363,
+      "actual_bytes": 38363,
+      "state": "complete",
+      "timestamp": 1795619842.631391
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/96/00/2b325970b3060c7cecebab6d295afe763365822b1306a12eeab198f74323/starlette-0.41.3-py3-none-any.whl",
+      "purpose": "starlette 0.41.3",
+      "estimated_bytes": 73225,
+      "actual_bytes": 73225,
+      "state": "complete",
+      "timestamp": 1795619843.0425856
+    },
+    {
+      "url": "https://pypi.org/pypi/uvicorn/0.34.0/json",
+      "purpose": "Python metadata",
+      "estimated_bytes": 8627,
+      "actual_bytes": 8627,
+      "state": "complete",
+      "timestamp": 1795619844.500267
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/61/14/33a3a1352cfa71812a3a21e8c9bfb83f60b0011f5e36f2b1399d51928209/uvicorn-0.34.0-py3-none-any.whl",
+      "purpose": "uvicorn 0.34.0",
+      "estimated_bytes": 62315,
+      "actual_bytes": 62315,
+      "state": "complete",
+      "timestamp": 1795619844.807438
+    },
+    {
+      "url": "https://registry.npmjs.org/react/19.2.0",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1734,
+      "actual_bytes": 1734,
+      "state": "complete",
+      "timestamp": 1795620546.2701716
+    },
+    {
+      "url": "https://registry.npmjs.org/react/-/react-19.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 24804,
+      "actual_bytes": 24804,
+      "state": "complete",
+      "timestamp": 1795620547.578183
+    },
+    {
+      "url": "https://registry.npmjs.org/react-dom/19.2.0",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2999,
+      "actual_bytes": 2999,
+      "state": "complete",
+      "timestamp": 1795620549.517117
+    },
+    {
+      "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1276384,
+      "actual_bytes": 1276384,
+      "state": "complete",
+      "timestamp": 1795620550.4384305
+    },
+    {
+      "url": "https://registry.npmjs.org/scheduler",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2818780,
+      "actual_bytes": 2818780,
+      "state": "complete",
+      "timestamp": 1795620563.1476564
+    },
+    {
+      "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.27.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 10015,
+      "actual_bytes": 10015,
+      "state": "complete",
+      "timestamp": 1795620580.84651
+    },
+    {
+      "url": "https://registry.npmjs.org/lucide-react/0.468.0",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2979,
+      "actual_bytes": 2979,
+      "state": "complete",
+      "timestamp": 1795620582.5630012
+    },
+    {
+      "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2739588,
+      "actual_bytes": 2739588,
+      "state": "complete",
+      "timestamp": 1795620583.5002184
+    },
+    {
+      "url": "https://registry.npmjs.org/hyperframes/0.9.94",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 4136,
+      "actual_bytes": 4136,
+      "state": "complete",
+      "timestamp": 1795620879.2941427
+    },
+    {
+      "url": "https://registry.npmjs.org/hyperframes/-/hyperframes-0.9.94.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 8549684,
+      "actual_bytes": 8549684,
+      "state": "complete",
+      "timestamp": 1795620881.2745256
+    },
+    {
+      "url": "https://registry.npmjs.org/hono",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 743599,
+      "actual_bytes": 743599,
+      "state": "complete",
+      "timestamp": 1795620982.6549857
+    },
+    {
+      "url": "https://registry.npmjs.org/hono/-/hono-4.13.22.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 250914,
+      "actual_bytes": 250914,
+      "state": "complete",
+      "timestamp": 1795620987.778375
+    },
+    {
+      "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/SKILL.md",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 7722,
+      "actual_bytes": 7722,
+      "state": "complete",
+      "timestamp": 1795621005.759788
+    },
+    {
+      "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/format.md",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 13729,
+      "actual_bytes": 13729,
+      "state": "complete",
+      "timestamp": 1795621007.1590407
+    },
+    {
+      "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/runtimes.md",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 4188,
+      "actual_bytes": 4188,
+      "state": "complete",
+      "timestamp": 1795621007.9756422
+    },
+    {
+      "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/motion.md",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 12496,
+      "actual_bytes": 12496,
+      "state": "complete",
+      "timestamp": 1795621009.058333
+    },
+    {
+      "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/LICENSE",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 10763,
+      "actual_bytes": 10763,
+      "state": "complete",
+      "timestamp": 1795621009.9272301
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/main/skills/threejs-fundamentals/SKILL.md",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 23598,
+      "actual_bytes": 23598,
+      "state": "complete",
+      "timestamp": 1795621011.3116133
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/main/LICENSE",
+      "purpose": "reviewed skill text",
+      "estimated_bytes": 1066,
+      "actual_bytes": 1066,
+      "state": "complete",
+      "timestamp": 1795621012.157845
+    },
+    {
+      "url": "https://registry.npmjs.org/open",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 74302,
+      "actual_bytes": 74302,
+      "state": "complete",
+      "timestamp": 1795621023.140258
+    },
+    {
+      "url": "https://registry.npmjs.org/open/-/open-10.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 15470,
+      "actual_bytes": 15470,
+      "state": "complete",
+      "timestamp": 1795621024.0730026
+    },
+    {
+      "url": "https://registry.npmjs.org/wsl-utils",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 5419,
+      "actual_bytes": 5419,
+      "state": "complete",
+      "timestamp": 1795621025.1058059
+    },
+    {
+      "url": "https://registry.npmjs.org/wsl-utils/-/wsl-utils-0.1.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2287,
+      "actual_bytes": 2287,
+      "state": "complete",
+      "timestamp": 1795621025.840063
+    },
+    {
+      "url": "https://registry.npmjs.org/is-wsl",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 9556,
+      "actual_bytes": 9556,
+      "state": "complete",
+      "timestamp": 1795621026.8066125
+    },
+    {
+      "url": "https://registry.npmjs.org/is-wsl/-/is-wsl-3.1.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1912,
+      "actual_bytes": 1912,
+      "state": "complete",
+      "timestamp": 1795621027.590246
+    },
+    {
+      "url": "https://registry.npmjs.org/is-inside-container",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1861,
+      "actual_bytes": 1861,
+      "state": "complete",
+      "timestamp": 1795621028.539628
+    },
+    {
+      "url": "https://registry.npmjs.org/is-inside-container/-/is-inside-container-1.0.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1821,
+      "actual_bytes": 1821,
+      "state": "complete",
+      "timestamp": 1795621029.3394575
+    },
+    {
+      "url": "https://registry.npmjs.org/is-docker",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 12041,
+      "actual_bytes": 12041,
+      "state": "complete",
+      "timestamp": 1795621030.3062875
+    },
+    {
+      "url": "https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1721,
+      "actual_bytes": 1721,
+      "state": "complete",
+      "timestamp": 1795621031.0650508
+    },
+    {
+      "url": "https://registry.npmjs.org/default-browser",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 14799,
+      "actual_bytes": 14799,
+      "state": "complete",
+      "timestamp": 1795621032.0559397
+    },
+    {
+      "url": "https://registry.npmjs.org/default-browser/-/default-browser-5.5.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 3165,
+      "actual_bytes": 3165,
+      "state": "complete",
+      "timestamp": 1795621032.9090855
+    },
+    {
+      "url": "https://registry.npmjs.org/bundle-name",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 7511,
+      "actual_bytes": 7511,
+      "state": "complete",
+      "timestamp": 1795621034.1129081
+    },
+    {
+      "url": "https://registry.npmjs.org/bundle-name/-/bundle-name-4.1.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1883,
+      "actual_bytes": 1883,
+      "state": "complete",
+      "timestamp": 1795621035.3219545
+    },
+    {
+      "url": "https://registry.npmjs.org/run-applescript",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 12986,
+      "actual_bytes": 12986,
+      "state": "complete",
+      "timestamp": 1795621037.0257788
+    },
+    {
+      "url": "https://registry.npmjs.org/run-applescript/-/run-applescript-7.1.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2193,
+      "actual_bytes": 2193,
+      "state": "complete",
+      "timestamp": 1795621037.824162
+    },
+    {
+      "url": "https://registry.npmjs.org/default-browser-id",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 9816,
+      "actual_bytes": 9816,
+      "state": "complete",
+      "timestamp": 1795621038.804859
+    },
+    {
+      "url": "https://registry.npmjs.org/default-browser-id/-/default-browser-id-5.0.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1811,
+      "actual_bytes": 1811,
+      "state": "complete",
+      "timestamp": 1795621040.3380992
+    },
+    {
+      "url": "https://registry.npmjs.org/define-lazy-prop",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 3781,
+      "actual_bytes": 3781,
+      "state": "complete",
+      "timestamp": 1795621042.7475245
+    },
+    {
+      "url": "https://registry.npmjs.org/define-lazy-prop/-/define-lazy-prop-3.0.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2063,
+      "actual_bytes": 2063,
+      "state": "complete",
+      "timestamp": 1795621043.770693
+    },
+    {
+      "url": "https://registry.npmjs.org/acorn",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 140145,
+      "actual_bytes": 140145,
+      "state": "complete",
+      "timestamp": 1795621044.7924933
+    },
+    {
+      "url": "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 134282,
+      "actual_bytes": 134282,
+      "state": "complete",
+      "timestamp": 1795621045.960781
+    },
+    {
+      "url": "https://registry.npmjs.org/citty",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 14898,
+      "actual_bytes": 14898,
+      "state": "complete",
+      "timestamp": 1795621047.270281
+    },
+    {
+      "url": "https://registry.npmjs.org/citty/-/citty-0.2.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 10298,
+      "actual_bytes": 10298,
+      "state": "complete",
+      "timestamp": 1795621048.1039774
+    },
+    {
+      "url": "https://registry.npmjs.org/debug",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 75577,
+      "actual_bytes": 75577,
+      "state": "complete",
+      "timestamp": 1795621049.1472313
+    },
+    {
+      "url": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 13449,
+      "actual_bytes": 13449,
+      "state": "complete",
+      "timestamp": 1795621050.1428127
+    },
+    {
+      "url": "https://registry.npmjs.org/ms",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 29397,
+      "actual_bytes": 29397,
+      "state": "complete",
+      "timestamp": 1795621051.1189702
+    },
+    {
+      "url": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2967,
+      "actual_bytes": 2967,
+      "state": "complete",
+      "timestamp": 1795621051.9155653
+    },
+    {
+      "url": "https://registry.npmjs.org/giget",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 46082,
+      "actual_bytes": 46082,
+      "state": "complete",
+      "timestamp": 1795621052.9496725
+    },
+    {
+      "url": "https://registry.npmjs.org/giget/-/giget-3.3.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 51726,
+      "actual_bytes": 51726,
+      "state": "complete",
+      "timestamp": 1795621053.883214
+    },
+    {
+      "url": "https://registry.npmjs.org/yauzl",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 21682,
+      "actual_bytes": 21682,
+      "state": "complete",
+      "timestamp": 1795621059.6239357
+    },
+    {
+      "url": "https://registry.npmjs.org/yauzl/-/yauzl-3.4.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 31577,
+      "actual_bytes": 31577,
+      "state": "complete",
+      "timestamp": 1795621060.704448
+    },
+    {
+      "url": "https://registry.npmjs.org/pend",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2839,
+      "actual_bytes": 2839,
+      "state": "complete",
+      "timestamp": 1795621063.8347497
+    },
+    {
+      "url": "https://registry.npmjs.org/pend/-/pend-1.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2308,
+      "actual_bytes": 2308,
+      "state": "complete",
+      "timestamp": 1795621066.7051885
+    },
+    {
+      "url": "https://registry.npmjs.org/ignore",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 108833,
+      "actual_bytes": 108833,
+      "state": "complete",
+      "timestamp": 1795621068.1634316
+    },
+    {
+      "url": "https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 15266,
+      "actual_bytes": 15266,
+      "state": "complete",
+      "timestamp": 1795621069.2343936
+    },
+    {
+      "url": "https://registry.npmjs.org/undici/7.30.1",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 6817,
+      "actual_bytes": 6817,
+      "state": "complete",
+      "timestamp": 1795621071.063138
+    },
+    {
+      "url": "https://registry.npmjs.org/undici/-/undici-7.30.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 405247,
+      "actual_bytes": 405247,
+      "state": "complete",
+      "timestamp": 1795621072.0669851
+    },
+    {
+      "url": "https://registry.npmjs.org/adm-zip",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 40019,
+      "actual_bytes": 40019,
+      "state": "complete",
+      "timestamp": 1795621086.0250802
+    },
+    {
+      "url": "https://registry.npmjs.org/adm-zip/-/adm-zip-0.6.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 35489,
+      "actual_bytes": 35489,
+      "state": "complete",
+      "timestamp": 1795621086.8644695
+    },
+    {
+      "url": "https://registry.npmjs.org/esbuild",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 889133,
+      "actual_bytes": 889133,
+      "state": "complete",
+      "timestamp": 1795621088.7670553
+    },
+    {
+      "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 34207,
+      "actual_bytes": 34207,
+      "state": "complete",
+      "timestamp": 1795621090.3984907
+    },
+    {
+      "url": "https://registry.npmjs.org/%40esbuild%2Fwin32-x64/0.28.2",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1772,
+      "actual_bytes": 1772,
+      "state": "complete",
+      "timestamp": 1795621091.6650617
+    },
+    {
+      "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4829680,
+      "actual_bytes": 4829680,
+      "state": "complete",
+      "timestamp": 1795621092.4564288
+    },
+    {
+      "url": "https://registry.npmjs.org/fontkit",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 49440,
+      "actual_bytes": 49440,
+      "state": "complete",
+      "timestamp": 1795621104.6654408
+    },
+    {
+      "url": "https://registry.npmjs.org/fontkit/-/fontkit-2.0.4.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1172861,
+      "actual_bytes": 1172861,
+      "state": "complete",
+      "timestamp": 1795621105.5029342
+    },
+    {
+      "url": "https://registry.npmjs.org/dfa",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 4669,
+      "actual_bytes": 4669,
+      "state": "complete",
+      "timestamp": 1795621130.493081
+    },
+    {
+      "url": "https://registry.npmjs.org/dfa/-/dfa-1.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 29338,
+      "actual_bytes": 29338,
+      "state": "complete",
+      "timestamp": 1795621131.4632943
+    },
+    {
+      "url": "https://registry.npmjs.org/clone",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 20280,
+      "actual_bytes": 20280,
+      "state": "complete",
+      "timestamp": 1795621133.4488387
+    },
+    {
+      "url": "https://registry.npmjs.org/clone/-/clone-2.1.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5814,
+      "actual_bytes": 5814,
+      "state": "complete",
+      "timestamp": 1795621134.5423992
+    },
+    {
+      "url": "https://registry.npmjs.org/brotli",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 7341,
+      "actual_bytes": 7341,
+      "state": "complete",
+      "timestamp": 1795621136.0424414
+    },
+    {
+      "url": "https://registry.npmjs.org/brotli/-/brotli-1.3.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 416657,
+      "actual_bytes": 416657,
+      "state": "complete",
+      "timestamp": 1795621136.944935
+    },
+    {
+      "url": "https://registry.npmjs.org/base64-js",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 17075,
+      "actual_bytes": 17075,
+      "state": "complete",
+      "timestamp": 1795621139.2065122
+    },
+    {
+      "url": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4109,
+      "actual_bytes": 4109,
+      "state": "complete",
+      "timestamp": 1795621139.9645684
+    },
+    {
+      "url": "https://registry.npmjs.org/restructure",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 22110,
+      "actual_bytes": 22110,
+      "state": "complete",
+      "timestamp": 1795621140.9425282
+    },
+    {
+      "url": "https://registry.npmjs.org/restructure/-/restructure-3.0.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 35779,
+      "actual_bytes": 35779,
+      "state": "complete",
+      "timestamp": 1795621141.7083504
+    },
+    {
+      "url": "https://registry.npmjs.org/%40swc%2Fhelpers",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 97565,
+      "actual_bytes": 97565,
+      "state": "complete",
+      "timestamp": 1795621144.4244442
+    },
+    {
+      "url": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.24.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 65699,
+      "actual_bytes": 65699,
+      "state": "complete",
+      "timestamp": 1795621146.040362
+    },
+    {
+      "url": "https://registry.npmjs.org/tiny-inflate",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 3124,
+      "actual_bytes": 3124,
+      "state": "complete",
+      "timestamp": 1795621200.7584443
+    },
+    {
+      "url": "https://registry.npmjs.org/tiny-inflate/-/tiny-inflate-1.0.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 15562,
+      "actual_bytes": 15562,
+      "state": "complete",
+      "timestamp": 1795621204.8617382
+    },
+    {
+      "url": "https://registry.npmjs.org/unicode-trie",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 7559,
+      "actual_bytes": 7559,
+      "state": "complete",
+      "timestamp": 1795621207.0687337
+    },
+    {
+      "url": "https://registry.npmjs.org/unicode-trie/-/unicode-trie-2.0.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 12320,
+      "actual_bytes": 12320,
+      "state": "complete",
+      "timestamp": 1795621207.9535122
+    },
+    {
+      "url": "https://registry.npmjs.org/pako",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 38326,
+      "actual_bytes": 38326,
+      "state": "complete",
+      "timestamp": 1795621209.6340742
+    },
+    {
+      "url": "https://registry.npmjs.org/pako/-/pako-0.2.9.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 194692,
+      "actual_bytes": 194692,
+      "state": "complete",
+      "timestamp": 1795621210.432321
+    },
+    {
+      "url": "https://registry.npmjs.org/fast-deep-equal",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 19619,
+      "actual_bytes": 19619,
+      "state": "complete",
+      "timestamp": 1795621212.7861948
+    },
+    {
+      "url": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 3656,
+      "actual_bytes": 3656,
+      "state": "complete",
+      "timestamp": 1795621214.3995106
+    },
+    {
+      "url": "https://registry.npmjs.org/unicode-properties",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 15990,
+      "actual_bytes": 15990,
+      "state": "complete",
+      "timestamp": 1795621215.72814
+    },
+    {
+      "url": "https://registry.npmjs.org/unicode-properties/-/unicode-properties-1.4.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 30825,
+      "actual_bytes": 30825,
+      "state": "complete",
+      "timestamp": 1795621216.5835254
+    },
+    {
+      "url": "https://registry.npmjs.org/postcss",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 362659,
+      "actual_bytes": 362659,
+      "state": "complete",
+      "timestamp": 1795621217.6654198
+    },
+    {
+      "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.33.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 53183,
+      "actual_bytes": 53183,
+      "state": "complete",
+      "timestamp": 1795621219.0207033
+    },
+    {
+      "url": "https://registry.npmjs.org/nanoid",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 160846,
+      "actual_bytes": 160846,
+      "state": "complete",
+      "timestamp": 1795621236.0406532
+    },
+    {
+      "url": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5721,
+      "actual_bytes": 5721,
+      "state": "complete",
+      "timestamp": 1795621237.1840913
+    },
+    {
+      "url": "https://registry.npmjs.org/picocolors",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 5887,
+      "actual_bytes": 5887,
+      "state": "complete",
+      "timestamp": 1795621240.0621557
+    },
+    {
+      "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2625,
+      "actual_bytes": 2625,
+      "state": "complete",
+      "timestamp": 1795621244.1408143
+    },
+    {
+      "url": "https://registry.npmjs.org/source-map-js",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 10139,
+      "actual_bytes": 10139,
+      "state": "complete",
+      "timestamp": 1795621248.84365
+    },
+    {
+      "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.4.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 38463,
+      "actual_bytes": 38463,
+      "state": "complete",
+      "timestamp": 1795621249.8281887
+    },
+    {
+      "url": "https://registry.npmjs.org/css-tree",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 71902,
+      "actual_bytes": 71902,
+      "state": "complete",
+      "timestamp": 1795621252.1659806
+    },
+    {
+      "url": "https://registry.npmjs.org/css-tree/-/css-tree-3.2.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 316943,
+      "actual_bytes": 316943,
+      "state": "complete",
+      "timestamp": 1795621253.1817322
+    },
+    {
+      "url": "https://registry.npmjs.org/mdn-data/2.27.1",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1767,
+      "actual_bytes": 1767,
+      "state": "complete",
+      "timestamp": 1795621285.552082
+    },
+    {
+      "url": "https://registry.npmjs.org/mdn-data/-/mdn-data-2.27.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 102934,
+      "actual_bytes": 102934,
+      "state": "complete",
+      "timestamp": 1795621286.6427255
+    },
+    {
+      "url": "https://registry.npmjs.org/puppeteer-core",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 565166,
+      "actual_bytes": 565166,
+      "state": "complete",
+      "timestamp": 1795621289.6780596
+    },
+    {
+      "url": "https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-25.18.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1258796,
+      "actual_bytes": 1258796,
+      "state": "complete",
+      "timestamp": 1795621292.3606408
+    },
+    {
+      "url": "https://registry.npmjs.org/ws",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 215483,
+      "actual_bytes": 215483,
+      "state": "complete",
+      "timestamp": 1795621335.3230345
+    },
+    {
+      "url": "https://registry.npmjs.org/ws/-/ws-8.23.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 35696,
+      "actual_bytes": 35696,
+      "state": "complete",
+      "timestamp": 1795621336.9336412
+    },
+    {
+      "url": "https://registry.npmjs.org/chromium-bidi/157.0.8090-0",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 4527,
+      "actual_bytes": 4527,
+      "state": "complete",
+      "timestamp": 1795621340.3638895
+    },
+    {
+      "url": "https://registry.npmjs.org/chromium-bidi/-/chromium-bidi-157.0.8090-0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 998413,
+      "actual_bytes": 998413,
+      "state": "complete",
+      "timestamp": 1795621341.499478
+    },
+    {
+      "url": "https://registry.npmjs.org/zod",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1153467,
+      "actual_bytes": 1153467,
+      "state": "complete",
+      "timestamp": 1795621359.48293
+    },
+    {
+      "url": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1141941,
+      "actual_bytes": 1141941,
+      "state": "complete",
+      "timestamp": 1795621369.0621502
+    },
+    {
+      "url": "https://registry.npmjs.org/mitt",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 16641,
+      "actual_bytes": 16641,
+      "state": "complete",
+      "timestamp": 1795621965.654337
+    },
+    {
+      "url": "https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 6147,
+      "actual_bytes": 6147,
+      "state": "complete",
+      "timestamp": 1795621966.4309428
+    },
+    {
+      "url": "https://registry.npmjs.org/devtools-protocol/0.0.1717327",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1937,
+      "actual_bytes": 1937,
+      "state": "complete",
+      "timestamp": 1795621967.855513
+    },
+    {
+      "url": "https://registry.npmjs.org/devtools-protocol/-/devtools-protocol-0.0.1717327.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 559658,
+      "actual_bytes": 559658,
+      "state": "complete",
+      "timestamp": 1795621968.65494
+    },
+    {
+      "url": "https://registry.npmjs.org/%40puppeteer%2Fbrowsers/3.2.7",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 3189,
+      "actual_bytes": 3189,
+      "state": "complete",
+      "timestamp": 1795621973.4202797
+    },
+    {
+      "url": "https://registry.npmjs.org/@puppeteer/browsers/-/browsers-3.2.7.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 97956,
+      "actual_bytes": 97956,
+      "state": "complete",
+      "timestamp": 1795621974.268128
+    },
+    {
+      "url": "https://registry.npmjs.org/yargs",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 350603,
+      "actual_bytes": 350603,
+      "state": "complete",
+      "timestamp": 1795621980.9713967
+    },
+    {
+      "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 48841,
+      "actual_bytes": 48841,
+      "state": "complete",
+      "timestamp": 1795621982.3188415
+    },
+    {
+      "url": "https://registry.npmjs.org/y18n",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 28451,
+      "actual_bytes": 28451,
+      "state": "complete",
+      "timestamp": 1795621987.5671918
+    },
+    {
+      "url": "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 6157,
+      "actual_bytes": 6157,
+      "state": "complete",
+      "timestamp": 1795621988.4170115
+    },
+    {
+      "url": "https://registry.npmjs.org/cliui",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 30917,
+      "actual_bytes": 30917,
+      "state": "complete",
+      "timestamp": 1795621990.115585
+    },
+    {
+      "url": "https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 19175,
+      "actual_bytes": 19175,
+      "state": "complete",
+      "timestamp": 1795621990.866672
+    },
+    {
+      "url": "https://registry.npmjs.org/wrap-ansi",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 27444,
+      "actual_bytes": 27444,
+      "state": "complete",
+      "timestamp": 1795621991.966237
+    },
+    {
+      "url": "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4316,
+      "actual_bytes": 4316,
+      "state": "complete",
+      "timestamp": 1795621992.7994852
+    },
+    {
+      "url": "https://registry.npmjs.org/strip-ansi",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 19300,
+      "actual_bytes": 19300,
+      "state": "complete",
+      "timestamp": 1795621993.83239
+    },
+    {
+      "url": "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2156,
+      "actual_bytes": 2156,
+      "state": "complete",
+      "timestamp": 1795621994.6980085
+    },
+    {
+      "url": "https://registry.npmjs.org/ansi-regex",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 22610,
+      "actual_bytes": 22610,
+      "state": "complete",
+      "timestamp": 1795621995.66609
+    },
+    {
+      "url": "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4310,
+      "actual_bytes": 4310,
+      "state": "complete",
+      "timestamp": 1795621997.3328762
+    },
+    {
+      "url": "https://registry.npmjs.org/ansi-styles",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 30713,
+      "actual_bytes": 30713,
+      "state": "complete",
+      "timestamp": 1795621998.7586865
+    },
+    {
+      "url": "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5836,
+      "actual_bytes": 5836,
+      "state": "complete",
+      "timestamp": 1795621999.7656345
+    },
+    {
+      "url": "https://registry.npmjs.org/string-width",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 34250,
+      "actual_bytes": 34250,
+      "state": "complete",
+      "timestamp": 1795622009.3982894
+    },
+    {
+      "url": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2989,
+      "actual_bytes": 2989,
+      "state": "complete",
+      "timestamp": 1795622010.55223
+    },
+    {
+      "url": "https://registry.npmjs.org/emoji-regex",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 40999,
+      "actual_bytes": 40999,
+      "state": "complete",
+      "timestamp": 1795622013.7721057
+    },
+    {
+      "url": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5610,
+      "actual_bytes": 5610,
+      "state": "complete",
+      "timestamp": 1795622015.6630619
+    },
+    {
+      "url": "https://registry.npmjs.org/get-east-asian-width",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 7020,
+      "actual_bytes": 7020,
+      "state": "complete",
+      "timestamp": 1795622021.8313782
+    },
+    {
+      "url": "https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5431,
+      "actual_bytes": 5431,
+      "state": "complete",
+      "timestamp": 1795622022.612024
+    },
+    {
+      "url": "https://registry.npmjs.org/escalade",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 13344,
+      "actual_bytes": 13344,
+      "state": "complete",
+      "timestamp": 1795622024.2457
+    },
+    {
+      "url": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4483,
+      "actual_bytes": 4483,
+      "state": "complete",
+      "timestamp": 1795622025.0616174
+    },
+    {
+      "url": "https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4510,
+      "actual_bytes": 4510,
+      "state": "complete",
+      "timestamp": 1795622026.570594
+    },
+    {
+      "url": "https://registry.npmjs.org/yargs-parser",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 114022,
+      "actual_bytes": 114022,
+      "state": "complete",
+      "timestamp": 1795622027.7425413
+    },
+    {
+      "url": "https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 21743,
+      "actual_bytes": 21743,
+      "state": "complete",
+      "timestamp": 1795622028.727923
+    },
+    {
+      "url": "https://registry.npmjs.org/get-caller-file",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 13601,
+      "actual_bytes": 13601,
+      "state": "complete",
+      "timestamp": 1795622033.4011226
+    },
+    {
+      "url": "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 2383,
+      "actual_bytes": 2383,
+      "state": "complete",
+      "timestamp": 1795622045.3255332
+    },
+    {
+      "url": "https://registry.npmjs.org/modern-tar",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 34794,
+      "actual_bytes": 34794,
+      "state": "complete",
+      "timestamp": 1795622047.1249883
+    },
+    {
+      "url": "https://registry.npmjs.org/modern-tar/-/modern-tar-0.8.6.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 26236,
+      "actual_bytes": 26236,
+      "state": "complete",
+      "timestamp": 1795622048.2683723
+    },
+    {
+      "url": "https://registry.npmjs.org/typed-query-selector",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 52084,
+      "actual_bytes": 52084,
+      "state": "complete",
+      "timestamp": 1795622050.9962728
+    },
+    {
+      "url": "https://registry.npmjs.org/typed-query-selector/-/typed-query-selector-2.12.4.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 6481,
+      "actual_bytes": 6481,
+      "state": "complete",
+      "timestamp": 1795622056.9441032
+    },
+    {
+      "url": "https://registry.npmjs.org/webdriver-bidi-protocol/1.0.2",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2398,
+      "actual_bytes": 2398,
+      "state": "complete",
+      "timestamp": 1795622059.5646095
+    },
+    {
+      "url": "https://registry.npmjs.org/webdriver-bidi-protocol/-/webdriver-bidi-protocol-1.0.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 38892,
+      "actual_bytes": 38892,
+      "state": "complete",
+      "timestamp": 1795622062.4565263
+    },
+    {
+      "url": "https://registry.npmjs.org/compare-versions",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 37451,
+      "actual_bytes": 37451,
+      "state": "complete",
+      "timestamp": 1795622064.357314
+    },
+    {
+      "url": "https://registry.npmjs.org/compare-versions/-/compare-versions-6.1.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 11531,
+      "actual_bytes": 11531,
+      "state": "complete",
+      "timestamp": 1795622065.1642652
+    },
+    {
+      "url": "https://registry.npmjs.org/%40hono%2Fnode-server",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 115386,
+      "actual_bytes": 115386,
+      "state": "complete",
+      "timestamp": 1795622066.7406125
+    },
+    {
+      "url": "https://registry.npmjs.org/@hono/node-server/-/node-server-2.1.11.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 38576,
+      "actual_bytes": 38576,
+      "state": "complete",
+      "timestamp": 1795622067.9074364
+    },
+    {
+      "url": "https://registry.npmjs.org/gsap/3.14.2",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2137,
+      "actual_bytes": 2137,
+      "state": "complete",
+      "timestamp": 1795622070.1885252
+    },
+    {
+      "url": "https://registry.npmjs.org/gsap/-/gsap-3.14.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1696880,
+      "actual_bytes": 1696880,
+      "state": "complete",
+      "timestamp": 1795622071.0070298
+    },
+    {
+      "url": "https://registry.npmjs.org/vite/6.4.1",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 5397,
+      "actual_bytes": 5397,
+      "state": "complete",
+      "timestamp": 1795622108.591211
+    },
+    {
+      "url": "https://registry.npmjs.org/vite/-/vite-6.4.1.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 631782,
+      "actual_bytes": 631782,
+      "state": "complete",
+      "timestamp": 1795622109.4347653
+    },
+    {
+      "url": "https://registry.npmjs.org/fdir",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 76905,
+      "actual_bytes": 76905,
+      "state": "complete",
+      "timestamp": 1795622137.5486171
+    },
+    {
+      "url": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 9742,
+      "actual_bytes": 9742,
+      "state": "complete",
+      "timestamp": 1795622138.7304187
+    },
+    {
+      "url": "https://registry.npmjs.org/rollup",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2770104,
+      "actual_bytes": 2770104,
+      "state": "complete",
+      "timestamp": 1795622140.531322
+    },
+    {
+      "url": "https://registry.npmjs.org/rollup/-/rollup-4.68.8.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 614320,
+      "actual_bytes": 614320,
+      "state": "complete",
+      "timestamp": 1795622145.4586525
+    },
+    {
+      "url": "https://registry.npmjs.org/%40types%2Festree",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 39052,
+      "actual_bytes": 39052,
+      "state": "complete",
+      "timestamp": 1795622149.883118
+    },
+    {
+      "url": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 5988,
+      "actual_bytes": 5988,
+      "state": "complete",
+      "timestamp": 1795622150.730532
+    },
+    {
+      "url": "https://registry.npmjs.org/%40rollup%2Frollup-win32-x64-msvc/4.68.8",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1986,
+      "actual_bytes": 1986,
+      "state": "complete",
+      "timestamp": 1795622152.1023524
+    },
+    {
+      "url": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.68.8.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 1054254,
+      "actual_bytes": 1054254,
+      "state": "complete",
+      "timestamp": 1795622152.9081297
+    },
+    {
+      "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 30947,
+      "actual_bytes": 30947,
+      "state": "complete",
+      "timestamp": 1795622155.5441353
+    },
+    {
+      "url": "https://registry.npmjs.org/%40esbuild%2Fwin32-x64/0.25.12",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 1374,
+      "actual_bytes": 1374,
+      "state": "complete",
+      "timestamp": 1795622156.932934
+    },
+    {
+      "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4484984,
+      "actual_bytes": 4484984,
+      "state": "complete",
+      "timestamp": 1795622158.1942713
+    },
+    {
+      "url": "https://registry.npmjs.org/picomatch",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 46877,
+      "actual_bytes": 46877,
+      "state": "complete",
+      "timestamp": 1795622171.2265718
+    },
+    {
+      "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 24326,
+      "actual_bytes": 24326,
+      "state": "complete",
+      "timestamp": 1795622172.3764417
+    },
+    {
+      "url": "https://registry.npmjs.org/tinyglobby",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 19921,
+      "actual_bytes": 19921,
+      "state": "complete",
+      "timestamp": 1795622174.5959327
+    },
+    {
+      "url": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 7873,
+      "actual_bytes": 7873,
+      "state": "complete",
+      "timestamp": 1795622176.275792
+    },
+    {
+      "url": "https://registry.npmjs.org/typescript/5.7.3",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 3945,
+      "actual_bytes": 3945,
+      "state": "complete",
+      "timestamp": 1795622178.509778
+    },
+    {
+      "url": "https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 4232501,
+      "actual_bytes": 4232501,
+      "state": "complete",
+      "timestamp": 1795622179.4156446
+    },
+    {
+      "url": "https://registry.npmjs.org/%40types%2Freact/19.0.3",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 4488,
+      "actual_bytes": 4488,
+      "state": "complete",
+      "timestamp": 1795622234.3192115
+    },
+    {
+      "url": "https://registry.npmjs.org/@types/react/-/react-19.0.3.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 143333,
+      "actual_bytes": 143333,
+      "state": "complete",
+      "timestamp": 1795622235.7695413
+    },
+    {
+      "url": "https://registry.npmjs.org/csstype",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 145370,
+      "actual_bytes": 145370,
+      "state": "complete",
+      "timestamp": 1795622245.929091
+    },
+    {
+      "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 146990,
+      "actual_bytes": 146990,
+      "state": "complete",
+      "timestamp": 1795622248.30413
+    },
+    {
+      "url": "https://registry.npmjs.org/%40types%2Freact-dom/19.0.2",
+      "purpose": "npm resolution metadata",
+      "estimated_bytes": 2342,
+      "actual_bytes": 2342,
+      "state": "complete",
+      "timestamp": 1795622255.6488485
+    },
+    {
+      "url": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.0.2.tgz",
+      "purpose": "npm package (scripts disabled)",
+      "estimated_bytes": 6012,
+      "actual_bytes": 6012,
+      "state": "complete",
+      "timestamp": 1795622257.248253
+    }
+  ],
+  "accounting": "HTTP response bodies; excludes TLS/header overhead and cloud documentation lookups. No model/browser auto-downloads.",
+  "runtime_estimates": {
+    "manual_generation": "Local export/import: 0 bytes; Codex conversation traffic external to setup ledger",
+    "trend_research": "Disabled in phase 1",
+    "youtube_upload": "Disabled in phase 1"
+  }
+}

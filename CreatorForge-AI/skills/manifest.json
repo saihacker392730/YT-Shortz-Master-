@@ -1,0 +1,51 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/SKILL.md",
+    "local": "hyperframes/SKILL.md",
+    "bytes": 7722,
+    "sha256": "6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/format.md",
+    "local": "hyperframes/references/format.md",
+    "bytes": 13729,
+    "sha256": "f61ac9f8dced54ccaf17e9e6f3b027bedd4d9ece2ec6dcba39823b06f53a332d",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/runtimes.md",
+    "local": "hyperframes/references/runtimes.md",
+    "bytes": 4188,
+    "sha256": "438b527d08c6aaef96f9750d4be68e8b558aebeb6ce96cf39c5338bd170032e5",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes/references/motion.md",
+    "local": "hyperframes/references/motion.md",
+    "bytes": 12496,
+    "sha256": "bd55ea56343346060cd612a30874996e82f48ac5051ecb2bd1ab01efe4e2fc71",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/LICENSE",
+    "local": "hyperframes/LICENSE",
+    "bytes": 10763,
+    "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/main/skills/threejs-fundamentals/SKILL.md",
+    "local": "threejs-fundamentals/SKILL.md",
+    "bytes": 23598,
+    "sha256": "cb6a0db8f05bb7d8196cad0ca6ae245e2baec53da4675e1b94be4fa735ed8a09",
+    "activation": "reference-only; not auto-discovered"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/main/LICENSE",
+    "local": "threejs-fundamentals/LICENSE",
+    "bytes": 1066,
+    "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+    "activation": "reference-only; not auto-discovered"
+  }
+]

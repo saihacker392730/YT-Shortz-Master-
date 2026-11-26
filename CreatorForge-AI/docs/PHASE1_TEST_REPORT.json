@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-26",
+  "checks": [
+    {
+      "name": "typescript",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.187,
+      "log": "docs/verify-typescript.txt"
+    },
+    {
+      "name": "frontend_build",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 33.891,
+      "log": "docs/verify-frontend_build.txt"
+    },
+    {
+      "name": "integration_tests",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 6.313,
+      "log": "docs/verify-integration_tests.txt"
+    },
+    {
+      "name": "windows_launchers",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 15.11,
+      "log": "docs/verify-windows_launchers.txt"
+    }
+  ],
+  "hyperframes_project_adapter": {
+    "passed": true,
+    "engine": "hyperframes",
+    "state": "completed",
+    "seconds": 22.94,
+    "error": null
+  },
+  "browser_navigation": {
+    "passed": true,
+    "routes": 13,
+    "project_save_and_preview": true
+  },
+  "windows_lifecycle": {
+    "passed": true,
+    "startup_bat": true,
+    "shutdown_bat": true,
+    "restart_queue_persistence": true,
+    "idempotent_start": true,
+    "url": "http://127.0.0.1:8765",
+    "left_running": true
+  }
+}

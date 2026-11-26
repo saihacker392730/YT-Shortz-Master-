@@ -1,0 +1,13 @@
+CreatorForge AI launched: http://127.0.0.1:8765
+CreatorForge AI is not running.
+CreatorForge AI already running: http://127.0.0.1:8765
+CreatorForge AI already running: http://127.0.0.1:8765
+{
+  "passed": true,
+  "startup_bat": true,
+  "shutdown_bat": true,
+  "restart_queue_persistence": true,
+  "idempotent_start": true,
+  "url": "http://127.0.0.1:8765",
+  "left_running": true
+}
